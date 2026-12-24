@@ -1,0 +1,15 @@
+{
+  "name": "kvn-transfers-live",
+  "version": "1.0.0",
+  "private": true,
+  "description": "КВН Трансферы — сайт с регистрацией: игроки, команды, свободные агенты и заявки на переходы.",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
